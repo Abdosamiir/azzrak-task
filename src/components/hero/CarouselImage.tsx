@@ -6,7 +6,7 @@ const CarouselImage = () => {
       <img
         src={heroPhoto}
         alt=""
-        className="w-1/2 rounded-full border-6 border-black outline-2 outline-orange"
+        className="w-full rounded-full border-6 border-black outline-2 outline-orange "
       />
     </div>
   );

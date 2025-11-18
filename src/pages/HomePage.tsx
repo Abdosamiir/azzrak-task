@@ -1,12 +1,18 @@
-import CategoryCard from "@/components/cards/CategoryCard";
-import CarouselImage from "@/components/hero/CarouselImage";
+// import CategoryCard from "@/components/cards/CategoryCard";
+import Header from "@/components/header/Header";
+import TopHeader from "@/components/header/TopHeader";
+import Hero from "@/components/hero/Hero";
+// import CarouselImage from "@/components/hero/CarouselImage";
 
 const HomePage = () => {
   return (
     <>
-      <CategoryCard bgColor="bg-bg-main" textColor="text-card-title" />
+      <TopHeader />
+      <Header />
+      <Hero />
+      {/* <CategoryCard bgColor="bg-bg-main" textColor="text-card-title" />
       <CategoryCard bgColor="bg-green" textColor="text-white" />
-      <CarouselImage />
+      <CarouselImage /> */}
     </>
   );
 };

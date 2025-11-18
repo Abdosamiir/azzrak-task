@@ -148,3 +148,9 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer components {
+  .icon-btn {
+    @apply border border-[#C8C8C8] rounded-full w-8 h-8 p-1 cursor-pointer;
+  }
+}
