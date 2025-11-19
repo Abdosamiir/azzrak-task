@@ -1,8 +1,9 @@
-// import CategoryCard from "@/components/cards/CategoryCard";
+import CategorySection from "@/components/category/CategorySection";
+import FeedBack from "@/components/feedback/FeedBack";
+import CategoryFoodSection from "@/components/food/CategoryFoodSection";
 import Header from "@/components/header/Header";
 import TopHeader from "@/components/header/TopHeader";
 import Hero from "@/components/hero/Hero";
-// import CarouselImage from "@/components/hero/CarouselImage";
 
 const HomePage = () => {
   return (
@@ -10,9 +11,9 @@ const HomePage = () => {
       <TopHeader />
       <Header />
       <Hero />
-      {/* <CategoryCard bgColor="bg-bg-main" textColor="text-card-title" />
-      <CategoryCard bgColor="bg-green" textColor="text-white" />
-      <CarouselImage /> */}
+      <CategorySection />
+      <CategoryFoodSection />
+      <FeedBack />
     </>
   );
 };

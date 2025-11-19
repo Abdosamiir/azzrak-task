@@ -13,14 +13,16 @@ import CarouselImage from "./CarouselImage";
 const Hero = () => {
   return (
     <div className="bg-bg-main min-h-screen flex flex-col justify-center items-center gap-6 ">
-      <h1>نكهاتنا المميزة توصل لسفرتك بكل حب</h1>
-      <p>
+      <h1 className="text-4xl font-bold ">
+        نكهاتنا المميزة توصل لسفرتك بكل حب
+      </h1>
+      <p className="text-card-title text-xl font-light">
         استمتع بأشهى الأطباق الطازجة، مُحضّرة بعناية، تجمع بين الوصفات التقليدية
         والنكهات العصرية
       </p>
       <Button
         size="lg"
-        className="bg-red hover:bg-red/70 text-white cursor-pointer rounded-full px-2! py-3! flex items-center gap-2"
+        className="bg-red hover:bg-red/70 text-white cursor-pointer rounded-full p-3! flex items-center gap-2"
       >
         <ArrowUpLeft className="bg-bg-main text-red rounded-full " />
         أطلب الآن
@@ -34,8 +36,8 @@ const Hero = () => {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious />
-        <CarouselNext />
+        <CarouselPrevious className="bg-green text-white cursor-pointer" />
+        <CarouselNext className="bg-green text-white cursor-pointer" />
       </Carousel>
     </div>
   );
