@@ -153,4 +153,15 @@
   .icon-btn {
     @apply border border-[#C8C8C8] rounded-full w-8 h-8 p-1 cursor-pointer;
   }
+
+  .footer-h1 {
+    @apply text-white font-normal text-xl flex flex-col items-end;
+  }
+
+  .footer-ul {
+    @apply flex flex-col gap-2 items-end mt-5;
+  }
+  .footer-li {
+    @apply hover:text-orange cursor-pointer inline-flex gap-2;
+  }
 }

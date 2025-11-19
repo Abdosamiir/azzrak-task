@@ -1,12 +1,10 @@
-import heroPhoto from "@/assets/images/hero.png";
-
-const CarouselImage = () => {
+const CarouselImage = ({ src }: { src: string }) => {
   return (
     <div>
       <img
-        src={heroPhoto}
+        src={src}
         alt=""
-        className="w-full rounded-full border-6 border-black outline-2 outline-orange "
+        className=" rounded-full border-4 border-black outline-2 outline-orange  "
       />
     </div>
   );

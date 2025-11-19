@@ -1,17 +1,27 @@
-import photo from "@/assets/images/fresh-crostata-isolated-transparent-background 1.png";
-
 type CategoryCardProps = {
-  bgColor: string;
-  textColor?: string;
+  src: string;
+  className?: string;
 };
-const CategoryCard = ({ bgColor, textColor }: CategoryCardProps) => {
+const CategoryCard = ({ src, className }: CategoryCardProps) => {
   return (
     <div
-      className={` w-46 h-55 rounded-t-full  flex flex-col gap-2 items-center justify-center ${bgColor}`}
+      className={`group w-46 h-55 rounded-t-full hover:bg-green transition-colors duration-300 delay-100 flex flex-col gap-2 items-center justify-center bg-bg-main ${className}`}
     >
-      <img src={photo} alt="" />
-      <p className={`text-xl ${textColor}`}>فطائر</p>
-      <p className={`text-lg ${textColor}`}>23 وجبة متاحة</p>
+      <img
+        src={src}
+        alt="photo"
+        className="group-hover:-rotate-20 transition-transform duration-300 delay-100"
+      />
+      <p
+        className={`text-xl text-card-title group-hover:text-white transition-colors duration-300 delay-100`}
+      >
+        فطائر
+      </p>
+      <p
+        className={`text-lg text-card-title group-hover:text-white transition-colors duration-300 delay-100`}
+      >
+        23 وجبة متاحة
+      </p>
     </div>
   );
 };
